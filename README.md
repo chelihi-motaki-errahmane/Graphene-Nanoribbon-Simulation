@@ -26,13 +26,6 @@ A "MUMPS is not available" warning is harmless (slower SciPy solver).
 | Anderson W = 0.3/0.6/1.0 t | ⟨T⟩ = 4.0 / 2.7 / 1.6 |
 | Magnetic field | first 1→3 step 0.212 / 0.285 eV (40 / 80 T) vs Landau level 0.200 / 0.284 eV |
 
-## Layout
-```
-gnr.py              lattice, leads, Peierls phase, disorder, bands, transmission
-run_bands.py  run_transport.py  run_qh.py   scripts producing the figures
-figures/ results/ report/ (report.tex, report.pdf: 2 pages)
-```
-
 ## Limitations
 Nearest-neighbour π-orbital model: no spin, interactions, edge relaxation (the +12 % edge-dimer bond is a phenomenological, illustrative choice), substrate; 12-16 disorder samples, lengths ≤ 20 nm (crossover, not deep localisation);
 40-80 T are far above laboratory fields; optical cutoff λ = hc/Eg is a single-particle estimate (many-body corrections are large).
