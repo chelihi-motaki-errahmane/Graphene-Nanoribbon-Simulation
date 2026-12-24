@@ -36,7 +36,3 @@ figures/ results/ report/ (report.tex, report.pdf: 2 pages)
 ## Limitations
 Nearest-neighbour π-orbital model: no spin, interactions, edge relaxation (the +12 % edge-dimer bond is a phenomenological, illustrative choice), substrate; 12-16 disorder samples, lengths ≤ 20 nm (crossover, not deep localisation);
 40-80 T are far above laboratory fields; optical cutoff λ = hc/Eg is a single-particle estimate (many-body corrections are large).
-
-## References
-Son, Cohen, Louie, PRL 97, 216803 (2006) (verified); Yang et al., arXiv:0706.1589 (verified); Groth et al., New J. Phys. 16, 063065 (2014) (Kwant);
-Castro Neto et al., RMP 81, 109 (2009); Datta, *Electronic Transport in Mesoscopic Systems* (1995) (last three from memory: check). MIT licence.
