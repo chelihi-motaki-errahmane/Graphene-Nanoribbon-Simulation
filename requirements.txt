@@ -1,0 +1,8 @@
+# Kwant 1.5 compiles against NumPy 1.x, so use a dedicated environment:
+numpy<2
+scipy
+matplotlib
+kwant==1.5.0
+# if pip fails to build kwant:  pip install "setuptools<75" wheel "cython<3.1" tinyarray sympy
+#                               pip install --no-build-isolation kwant
+# (conda-forge:  conda install -c conda-forge kwant   also works and ships MUMPS = faster)
